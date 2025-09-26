@@ -1,0 +1,70 @@
+/* Reset suave */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  transition: background 0.3s;
+}
+
+/* Sección inicio */
+#inicio {
+  background: linear-gradient(to right, #0d0d0d, #1a1a1a);
+  color: #fff;
+}
+
+/* Botones */
+.btn-primary {
+  background: #007bff;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+/* Tarjetas proyectos */
+.card {
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Imagen sobre mí */
+#sobre-mi img {
+  border: 3px solid #007bff;
+}
+
+/* Imagen perfil */
+.perfil-img {
+  max-width: 280px;     /* tamaño controlado */
+  border-radius: 50%;   /* efecto circular */
+  border: 4px solid #007bff;
+  transition: transform 0.3s ease;
+}
+
+.perfil-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,123,255,0.6);
+}
+
+/* Texto justificado */
+.text-justify {
+  text-align: justify;
+}
+
+/* Contact cards */
+.contact-card {
+  background: #1a1a1a;
+  border: 1px solid #2c2c2c;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0,123,255,0.5);
+}
